@@ -324,3 +324,5 @@
 {"type": "changed", "id": "HORIZON-CL4-2027-01-MAT-PROD-02", "at": "2026-11-27T21:35:04.645564+00:00"}
 {"type": "removed_or_closed", "id": "HORIZON-CL4-2027-01-MAT-PROD-42", "at": "2026-11-29T20:50:03.206401+00:00"}
 {"type": "removed_or_closed", "id": "HORIZON-CL4-2027-01-MAT-PROD-49", "at": "2026-11-29T20:50:03.206401+00:00"}
+{"type": "added", "id": "HORIZON-CL4-2027-01-MAT-PROD-42", "at": "2026-11-30T08:55:35.561876+00:00"}
+{"type": "added", "id": "HORIZON-CL4-2027-01-MAT-PROD-49", "at": "2026-11-30T08:55:35.561876+00:00"}
