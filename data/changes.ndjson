@@ -338,3 +338,8 @@
 {"type": "changed", "id": "HORIZON-CL4-2027-01-MAT-PROD-02", "at": "2026-12-01T03:03:56.363967+00:00"}
 {"type": "changed", "id": "HORIZON-CL4-2027-01-MAT-PROD-50", "at": "2026-12-01T03:03:56.363967+00:00"}
 {"type": "changed", "id": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage", "at": "2026-12-02T03:25:41.031256+00:00"}
+{"type": "added", "id": "HORIZON-WIDERA-2027-05-ERA-03", "at": "2026-12-08T02:30:19.927556+00:00"}
+{"type": "added", "id": "HORIZON-WIDERA-2027-05-ERA-05", "at": "2026-12-08T02:30:19.927556+00:00"}
+{"type": "added", "id": "HORIZON-WIDERA-2027-05-ERA-01", "at": "2026-12-08T02:30:19.927556+00:00"}
+{"type": "added", "id": "HORIZON-WIDERA-2027-05-ERA-02", "at": "2026-12-08T02:30:19.927556+00:00"}
+{"type": "added", "id": "HORIZON-WIDERA-2027-05-ERA-04", "at": "2026-12-08T02:30:19.927556+00:00"}
