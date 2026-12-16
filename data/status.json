@@ -1,8 +1,8 @@
 {
   "source": "European Commission SEDIA Search API",
   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-search",
-  "fetched_at": "2026-12-15T14:21:23.490790+00:00",
-  "open_calls": 58,
+  "fetched_at": "2026-12-16T08:47:21.049680+00:00",
+  "open_calls": 61,
   "ok": true,
-  "sha256": "a311f92de95cf3c2c9aebd51fb3730e805c56910628db6d5cdc58390babc8f7e"
+  "sha256": "625bd45eac0905c92c444eca084363aaa942c50e9093ddf0878a4172bb2b693e"
 }
